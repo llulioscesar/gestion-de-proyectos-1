@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerencia de Proyectos I</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #1a1a2e;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #e94560;
+    }
+    p.subtitle {
+      color: #aaa;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      width: 100%;
+    }
+    a.card {
+      background: #16213e;
+      border: 1px solid #0f3460;
+      border-radius: 12px;
+      padding: 30px 24px;
+      text-decoration: none;
+      color: #fff;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    a.card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 24px rgba(233, 69, 96, 0.3);
+      border-color: #e94560;
+    }
+    .card-number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #e94560;
+      min-width: 50px;
+      text-align: center;
+    }
+    .card-info h2 {
+      font-size: 1.1rem;
+      margin-bottom: 4px;
+    }
+    .card-info span {
+      font-size: 0.85rem;
+      color: #888;
+    }
+  </style>
+</head>
+<body>
+  <h1>Gerencia de Proyectos I</h1>
+  <p class="subtitle">Selecciona una escena para comenzar</p>
+  <div class="grid">
+    <a class="card" href="ES0/">
+      <div class="card-number">0</div>
+      <div class="card-info">
+        <h2>Escena 0</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES1/">
+      <div class="card-number">1</div>
+      <div class="card-info">
+        <h2>Escena 1</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES2/">
+      <div class="card-number">2</div>
+      <div class="card-info">
+        <h2>Escena 2</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES3/">
+      <div class="card-number">3</div>
+      <div class="card-info">
+        <h2>Escena 3</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES4/">
+      <div class="card-number">4</div>
+      <div class="card-info">
+        <h2>Escena 4</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES5/">
+      <div class="card-number">5</div>
+      <div class="card-info">
+        <h2>Escena 5</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES6/">
+      <div class="card-number">6</div>
+      <div class="card-info">
+        <h2>Escena 6</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES7/">
+      <div class="card-number">7</div>
+      <div class="card-info">
+        <h2>Escena 7</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+    <a class="card" href="ES8/">
+      <div class="card-number">8</div>
+      <div class="card-info">
+        <h2>Escena 8</h2>
+        <span>Abrir presentaci&oacute;n</span>
+      </div>
+    </a>
+  </div>
+</body>
+</html>
