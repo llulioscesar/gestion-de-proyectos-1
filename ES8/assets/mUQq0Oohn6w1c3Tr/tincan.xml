@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+	<activities>
+		<activity id="5cWIKk0cxnR_course_id" type="http://adlnet.gov/expapi/activities/course">
+			<name lang="und">PYESC405EU4E8AR1KV01</name>
+			<description lang="und" />
+			<launch lang="und">index_lms.html</launch>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6Xwz4uqoIXK" type="http://adlnet.gov/expapi/activities/objective">
+			<name lang="und">PYESC405EU4E8AR1KV01</name>
+			<description lang="und">PYESC405EU4E8AR1KV01</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/65bd0hVFiJG" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">body</name>
+			<description lang="und">body</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6FthqmPBASF" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Diapositiva sin título</name>
+			<description lang="und">Diapositiva sin título</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5uenrTcywXw" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5uenrTcywXw/6DTWPuuXmS9" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6ZMcPcUWA4w[.]choice_6IoEuRz2aYx</correctResponsePattern>
+				<correctResponsePattern>statement_6TwxUh4bSwO[.]choice_5sqOEMhCqSO</correctResponsePattern>
+				<correctResponsePattern>statement_5rN4r0Gdg0s[.]choice_6QOubxnaQUr</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6ZMcPcUWA4w</id>
+					<description lang="und">01 Arrastre aqui - Rectángulo</description>
+				</component>
+				<component>
+					<id>statement_6TwxUh4bSwO</id>
+					<description lang="und">02 Arrastre aqui - Rectángulo</description>
+				</component>
+				<component>
+					<id>statement_5rN4r0Gdg0s</id>
+					<description lang="und">03 Arrastre aqui - Rectángulo</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6IoEuRz2aYx</id>
+					<description lang="und">01 Imagen 10 - 09-Cuadro-02.png</description>
+				</component>
+				<component>
+					<id>choice_5sqOEMhCqSO</id>
+					<description lang="und">02 Imagen 9 - 09-Cuadro-02.png</description>
+				</component>
+				<component>
+					<id>choice_6QOubxnaQUr</id>
+					<description lang="und">03 Imagen 11 - 09-Cuadro-02.png</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6RS0HOVUTWu" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6RS0HOVUTWu/5bNQbt87OG8" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_5kEipE3g3a2[.]choice_6aasrztvuGp</correctResponsePattern>
+				<correctResponsePattern>statement_5kEaIlGdH1e[.]choice_6qGYfMpVRUQ</correctResponsePattern>
+				<correctResponsePattern>statement_6U0keuYp71n[.]choice_5Vp2ZGFsOam</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_5kEipE3g3a2</id>
+					<description lang="und">04 Arrastre aqui - Rectángulo</description>
+				</component>
+				<component>
+					<id>statement_5kEaIlGdH1e</id>
+					<description lang="und">05 Arrastre aqui - Rectángulo</description>
+				</component>
+				<component>
+					<id>statement_6U0keuYp71n</id>
+					<description lang="und">06 Arrastre aqui - Rectángulo</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6aasrztvuGp</id>
+					<description lang="und">04 Imagen 10 - 09-Cuadro-02.png</description>
+				</component>
+				<component>
+					<id>choice_6qGYfMpVRUQ</id>
+					<description lang="und">05 Imagen 9 - 09-Cuadro-02.png</description>
+				</component>
+				<component>
+					<id>choice_5Vp2ZGFsOam</id>
+					<description lang="und">06 Imagen 11 - 09-Cuadro-02.png</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5gZlnqd6qCN" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5gZlnqd6qCN/5dy0ClUEaBQ" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6r3BgBh3PNm[.]choice_6oysSy2qoUd</correctResponsePattern>
+				<correctResponsePattern>statement_6daHywAaRAX[.]choice_6XcEExLkNbg</correctResponsePattern>
+				<correctResponsePattern>statement_6UFzLeOrriO[.]choice_6ORql4iztYw</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6r3BgBh3PNm</id>
+					<description lang="und">07 Arrastre aqui - Rectángulo</description>
+				</component>
+				<component>
+					<id>statement_6daHywAaRAX</id>
+					<description lang="und">08 Arrastre aqui - Rectángulo</description>
+				</component>
+				<component>
+					<id>statement_6UFzLeOrriO</id>
+					<description lang="und">09 Arrastre aqui - Rectángulo</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6oysSy2qoUd</id>
+					<description lang="und">07 Imagen 10 - 09-Cuadro-02.png</description>
+				</component>
+				<component>
+					<id>choice_6XcEExLkNbg</id>
+					<description lang="und">08 Imagen 9 - 09-Cuadro-02.png</description>
+				</component>
+				<component>
+					<id>choice_6ORql4iztYw</id>
+					<description lang="und">09 Imagen 11 - 09-Cuadro-02.png</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5elP3nsn1dJ" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Diapositiva de resultados</name>
+			<description lang="und">Diapositiva de resultados</description>
+		</activity>
+	</activities>
+</tincan>

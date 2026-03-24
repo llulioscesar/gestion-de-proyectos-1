@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+	<activities>
+		<activity id="5cWIKk0cxnR_course_id" type="http://adlnet.gov/expapi/activities/course">
+			<name lang="und">PYESC405EU3E5AR1KV01</name>
+			<description lang="und" />
+			<launch lang="und">index_lms.html</launch>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6Xwz4uqoIXK" type="http://adlnet.gov/expapi/activities/objective">
+			<name lang="und">PYESC405EU3E5AR1KV01</name>
+			<description lang="und">PYESC405EU3E5AR1KV01</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/65bd0hVFiJG" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">body</name>
+			<description lang="und">body</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5vC60UDQTw9" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Diapositiva sin título</name>
+			<description lang="und">Diapositiva sin título</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6bJq3kRkPGa" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6bJq3kRkPGa/67W48FLd9bC" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_5gNh6Y2KNvQ[.]choice_6WKhZ85oUY7</correctResponsePattern>
+				<correctResponsePattern>statement_5fzsMS97tGU[.]choice_6dFYN6RZ18Y</correctResponsePattern>
+				<correctResponsePattern>statement_5eSTiFWrvTf[.]choice_66FjWi9E4z1</correctResponsePattern>
+				<correctResponsePattern>statement_5WxLp9Vwpcr[.]choice_61C9znd903H</correctResponsePattern>
+				<correctResponsePattern>statement_69kIQyxb1eo[.]choice_5xXCoZO4tAW</correctResponsePattern>
+				<correctResponsePattern>statement_6Utq0LZTBjs[.]choice_6EKPpG5T9ki</correctResponsePattern>
+				<correctResponsePattern>statement_63uz1mWJrVs[.]choice_6lFJt9pO1E4</correctResponsePattern>
+				<correctResponsePattern>statement_5eaOErKWqjL[.]choice_5pEyEuyteiC</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_5gNh6Y2KNvQ</id>
+					<description lang="und">04 Punto caliente 1 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5fzsMS97tGU</id>
+					<description lang="und">05 Punto caliente 2 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5eSTiFWrvTf</id>
+					<description lang="und">06 Punto caliente 3 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5WxLp9Vwpcr</id>
+					<description lang="und">10 Punto caliente 4 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_69kIQyxb1eo</id>
+					<description lang="und">11 Punto caliente 5 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_6Utq0LZTBjs</id>
+					<description lang="und">15 Punto caliente 6 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_63uz1mWJrVs</id>
+					<description lang="und">16 Punto caliente 7 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5eaOErKWqjL</id>
+					<description lang="und">17 Punto caliente 8 - Punto caliente rectangular</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6WKhZ85oUY7</id>
+					<description lang="und">04 Imag - 22-Cuadro-04.png</description>
+				</component>
+				<component>
+					<id>choice_6dFYN6RZ18Y</id>
+					<description lang="und">05 Imag - 22-Cuadro-05.png</description>
+				</component>
+				<component>
+					<id>choice_66FjWi9E4z1</id>
+					<description lang="und">06 Imag - 22-Cuadro-06.png</description>
+				</component>
+				<component>
+					<id>choice_61C9znd903H</id>
+					<description lang="und">10 Imag - 22-Cuadro-10.png</description>
+				</component>
+				<component>
+					<id>choice_5xXCoZO4tAW</id>
+					<description lang="und">11 Imag - 22-Cuadro-11.png</description>
+				</component>
+				<component>
+					<id>choice_6EKPpG5T9ki</id>
+					<description lang="und">15 Imag - 22-Cuadro-15.png</description>
+				</component>
+				<component>
+					<id>choice_6lFJt9pO1E4</id>
+					<description lang="und">16 Imag - 22-Cuadro-16.png</description>
+				</component>
+				<component>
+					<id>choice_5pEyEuyteiC</id>
+					<description lang="und">17 Imag - 22-Cuadro-17.png</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5elP3nsn1dJ" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Diapositiva de resultados</name>
+			<description lang="und">Diapositiva de resultados</description>
+		</activity>
+	</activities>
+</tincan>

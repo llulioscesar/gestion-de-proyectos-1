@@ -1,0 +1,50 @@
+{
+  "version": "3.75.30269.0",
+  "course_id": "6R3uWiF4VXz_course_id",
+  "title": "PYESC405EU3E5MA1KV01",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Escena sin título"
+    },
+    {
+      "title": "Emergentes"
+    }
+  ],
+  "slides": [
+    {
+      "id": "5o7Z1pk1j9V",
+      "title": "home",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "6Z5bYLWRcqg",
+      "title": "SIN referencia",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "5qNWQRZOJe2",
+      "title": "SIN referencia",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "6Q37gac2uyH",
+      "title": "CREDITOS",
+      "scene_index": "2.1"
+    },
+    {
+      "id": "5cSif57zNjF",
+      "title": "REFERENCIAS",
+      "scene_index": "2.2"
+    }
+  ],
+  "player": {
+    "name": "unified",
+    "width": 870,
+    "height": 620
+  },
+  "stage": {
+    "width": 850,
+    "height": 600
+  }
+}

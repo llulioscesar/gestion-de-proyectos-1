@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+	<activities>
+		<activity id="5cWIKk0cxnR_course_id" type="http://adlnet.gov/expapi/activities/course">
+			<name lang="und">PYESC405EU2E4AR1KV01</name>
+			<description lang="und" />
+			<launch lang="und">index_lms.html</launch>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6Xwz4uqoIXK" type="http://adlnet.gov/expapi/activities/objective">
+			<name lang="und">PYESC405EU2E4AR1KV01</name>
+			<description lang="und">PYESC405EU2E4AR1KV01</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/65bd0hVFiJG" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">body</name>
+			<description lang="und">body</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6P1yC4l6P01" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Diapositiva sin título</name>
+			<description lang="und">Diapositiva sin título</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6bJq3kRkPGa" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6bJq3kRkPGa/67W48FLd9bC" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_6Zm0JrP2And[.]choice_5rYh6A7fFaJ</correctResponsePattern>
+				<correctResponsePattern>statement_6Gfeng2Lcub[.]choice_6JIS1ZusnOT</correctResponsePattern>
+				<correctResponsePattern>statement_6hojSpj4yJu[.]choice_5fYB7SHAkTh</correctResponsePattern>
+				<correctResponsePattern>statement_5tCjNKbKsSx[.]choice_6aRecyGArQC</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_6Zm0JrP2And</id>
+					<description lang="und">Punto caliente 1 - Punto caliente rectangular 1</description>
+				</component>
+				<component>
+					<id>statement_6Gfeng2Lcub</id>
+					<description lang="und">Punto caliente 1.2 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_6hojSpj4yJu</id>
+					<description lang="und">Punto caliente 1.3 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5tCjNKbKsSx</id>
+					<description lang="und">Punto caliente 1.5 - Punto caliente rectangular</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_5rYh6A7fFaJ</id>
+					<description lang="und">Arrastrar C - 13-Graf-07.png</description>
+				</component>
+				<component>
+					<id>choice_6JIS1ZusnOT</id>
+					<description lang="und">Arrastrar E - 13-Graf-09.png</description>
+				</component>
+				<component>
+					<id>choice_5fYB7SHAkTh</id>
+					<description lang="und">Arrastrar A - 13-Graf-05.png</description>
+				</component>
+				<component>
+					<id>choice_6aRecyGArQC</id>
+					<description lang="und">Arrastrar B - 13-Graf-06.png</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6O4zyQvhTYp" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/6O4zyQvhTYp/6TjMSeM1rg7" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+			<name lang="und">Arrastrar y soltar</name>
+			<description lang="und">Arrastrar y soltar</description>
+			<interactionType>matching</interactionType>
+			<correctResponsePatterns>
+				<correctResponsePattern>statement_5WzeLscwBp0[.]choice_6f1n1gImnso</correctResponsePattern>
+				<correctResponsePattern>statement_5WDitFwSO3O[.]choice_6dEnyQhciM3</correctResponsePattern>
+				<correctResponsePattern>statement_6IiXzNnMCyE[.]choice_6QPce2NuXmL</correctResponsePattern>
+				<correctResponsePattern>statement_5bpVr3ABVEt[.]choice_67xIUoEPCfi</correctResponsePattern>
+				<correctResponsePattern>statement_6chX8FReXkc[.]choice_6lzLTHEQKaE</correctResponsePattern>
+			</correctResponsePatterns>
+			<source>
+				<component>
+					<id>statement_5WzeLscwBp0</id>
+					<description lang="und">Punto caliente 1.1.1 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5WDitFwSO3O</id>
+					<description lang="und">Punto caliente 1.2.1 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_6IiXzNnMCyE</id>
+					<description lang="und">Punto caliente 1.4.1 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_5bpVr3ABVEt</id>
+					<description lang="und">Punto caliente 1.5.2 - Punto caliente rectangular</description>
+				</component>
+				<component>
+					<id>statement_6chX8FReXkc</id>
+					<description lang="und">Punto caliente 1.5.3 - Punto caliente rectangular</description>
+				</component>
+			</source>
+			<target>
+				<component>
+					<id>choice_6f1n1gImnso</id>
+					<description lang="und">Arrastrar J - 13-Graf-14.png</description>
+				</component>
+				<component>
+					<id>choice_6dEnyQhciM3</id>
+					<description lang="und">Arrastrar N - 13-Graf-18.png</description>
+				</component>
+				<component>
+					<id>choice_6QPce2NuXmL</id>
+					<description lang="und">Arrastrar G - 13-Graf-11.png</description>
+				</component>
+				<component>
+					<id>choice_67xIUoEPCfi</id>
+					<description lang="und">Arrastrar L - 13-Graf-16.png</description>
+				</component>
+				<component>
+					<id>choice_6lzLTHEQKaE</id>
+					<description lang="und">Arrastrar H - 13-Graf-12.png</description>
+				</component>
+			</target>
+		</activity>
+		<activity id="5cWIKk0cxnR_course_id/5elP3nsn1dJ" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">Diapositiva de resultados</name>
+			<description lang="und">Diapositiva de resultados</description>
+		</activity>
+	</activities>
+</tincan>

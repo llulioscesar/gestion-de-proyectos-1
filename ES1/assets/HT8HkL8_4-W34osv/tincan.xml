@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+	<activities>
+		<activity id="6R3uWiF4VXz_course_id" type="http://adlnet.gov/expapi/activities/course">
+			<name lang="und">PYESC405EU1E1MA2KV01</name>
+			<description lang="und" />
+			<launch lang="und">index_lms.html</launch>
+		</activity>
+		<activity id="6R3uWiF4VXz_course_id/5o7Z1pk1j9V" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">home</name>
+			<description lang="und">home</description>
+		</activity>
+		<activity id="6R3uWiF4VXz_course_id/6Z5bYLWRcqg" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">SIN referencia</name>
+			<description lang="und">SIN referencia</description>
+		</activity>
+		<activity id="6R3uWiF4VXz_course_id/6Q37gac2uyH" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">CREDITOS</name>
+			<description lang="und">CREDITOS</description>
+		</activity>
+		<activity id="6R3uWiF4VXz_course_id/5cSif57zNjF" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">REFERENCIAS</name>
+			<description lang="und">REFERENCIAS</description>
+		</activity>
+		<activity id="6R3uWiF4VXz_course_id/6HqCwCwov5r" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">CON referencia</name>
+			<description lang="und">CON referencia</description>
+		</activity>
+		<activity id="6R3uWiF4VXz_course_id/6JboS8cIupV" type="http://adlnet.gov/expapi/activities/module">
+			<name lang="und">popUP</name>
+			<description lang="und">popUP</description>
+		</activity>
+	</activities>
+</tincan>

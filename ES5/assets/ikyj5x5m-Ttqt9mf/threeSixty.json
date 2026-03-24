@@ -1,0 +1,42 @@
+{
+  "version": "3.68.28887.0",
+  "course_id": "5cWIKk0cxnR_course_id",
+  "title": "PYESC405EU3E5AR1KV01",
+  "thumbnail": "story_content/thumbnail.jpg",
+  "scenes": [
+    {
+      "title": "Escena sin título"
+    }
+  ],
+  "slides": [
+    {
+      "id": "65bd0hVFiJG",
+      "title": "body",
+      "scene_index": "1.1"
+    },
+    {
+      "id": "5vC60UDQTw9",
+      "title": "Diapositiva sin título",
+      "scene_index": "1.2"
+    },
+    {
+      "id": "6bJq3kRkPGa",
+      "title": "Arrastrar y soltar",
+      "scene_index": "1.3"
+    },
+    {
+      "id": "5elP3nsn1dJ",
+      "title": "Diapositiva de resultados",
+      "scene_index": "1.4"
+    }
+  ],
+  "player": {
+    "name": "classic",
+    "width": 870,
+    "height": 620
+  },
+  "stage": {
+    "width": 850,
+    "height": 600
+  }
+}
